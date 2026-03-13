@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Booking Form - Auto Spa</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #007bff;
+            margin-bottom: 20px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        button {
+            background: #007bff;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Booking Form</h2>
+
+    <!-- ✅ IMPORTANT FORM -->
+    <form action="php/process_booking.php" method="POST">
+
+        <label>Full Name *</label>
+        <input type="text" name="name" required>
+
+        <label>Email Address *</label>
+        <input type="email" name="email" required>
+
+        <label>Phone Number *</label>
+        <input type="text" name="phone" required>
+
+        <label>Select Service *</label>
+        <select name="service" required>
+            <option value="">-- Choose a Service --</option>
+            <option value="Car Wash">Car Wash</option>
+            <option value="Interior Cleaning">Interior Cleaning</option>
+            <option value="Full Service">Full Service</option>
+        </select>
+
+        <label>Preferred Date *</label>
+        <input type="date" name="date" required>
+
+        <label>Preferred Time *</label>
+        <input type="time" name="time" required>
+
+        <label>Special Requests / Notes</label>
+        <textarea name="notes" rows="4"></textarea>
+
+        <button type="submit">BOOK APPOINTMENT</button>
+    </form>
+</div>
+
+</body>
+</html>
